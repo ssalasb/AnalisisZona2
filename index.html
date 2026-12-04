@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AnalisisZona2 - Río Magdalena (2018)</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+    .contenedor {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      color: #0f4c81;
+      font-size: 1.8rem;
+      margin-top: 0;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 12px;
+    }
+    h2 {
+      color: #1e3a8a;
+      font-size: 1.25rem;
+      margin-top: 28px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 12px;
+    }
+    .caja-boton {
+      text-align: center;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid #e5e7eb;
+    }
+    .boton-mapa {
+      display: inline-block;
+      background-color: #0f4c81;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 14px 28px;
+      border-radius: 8px;
+    }
+    .boton-mapa:hover {
+      background-color: #09355c;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>AnalisisZona2</h1>
+    <p>
+      Mapa interactivo sobre análisis de la dinámica del Río Magdalena (zona 2 - año 2018). Este proyecto reúne nuestro análisis cartográfico y de geoprocesamiento vectorial.
+    </p>
+
+    <h2>¿Qué vas a encontrar en este mapa?</h2>
+    <ul>
+      <li><strong>Coberturas base (2018):</strong> Delimitación del cauce del río (<code>CAUCE_2018</code>) y de las islas o zonas de vegetación (<code>VEGETACION_2018</code>) dentro del cuadrante Zona_Estudio.</li>
+      <li><strong>Geoprocesos vectoriales:</strong> Resultados de área de influencia (<code>ZONA_2_RIO_BUFFER_AÑO</code>), recorte espacial (<code>ZONA_2_RIO_CLIP</code>) y unión de entidades (<code>ZONAS_RIO_UNIR</code>).</li>
+      <li><strong>Control individual de capas:</strong> Herramienta para comparar cada etapa del proceso y consulta directa de atributos al hacer clic sobre cualquier polígono.</li>
+    </ul>
+
+    <div class="caja-boton">
+      <a href="mapa.html" class="boton-mapa">Explorar el mapa interactivo →</a>
+    </div>
+  </div>
+</body>
+</html>
