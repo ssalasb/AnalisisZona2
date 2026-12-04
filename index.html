@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AnalisisZona2 - Río Magdalena (2018)</title>
+  <title>Análisis de la Zona 2 - Río Magdalena (2018)</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -39,9 +39,17 @@
     li {
       margin-bottom: 12px;
     }
+    .autores {
+      margin-top: 28px;
+      padding: 14px 18px;
+      background-color: #f8fafc;
+      border-left: 4px solid #0f4c81;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
     .caja-boton {
       text-align: center;
-      margin-top: 36px;
+      margin-top: 32px;
       padding-top: 24px;
       border-top: 1px solid #e5e7eb;
     }
@@ -62,17 +70,21 @@
 </head>
 <body>
   <div class="contenedor">
-    <h1>AnalisisZona2</h1>
+    <h1>Análisis de la Zona 2</h1>
     <p>
-      Mapa interactivo sobre análisis de la dinámica del Río Magdalena (zona 2 - año 2018). Este proyecto reúne nuestro análisis cartográfico y de geoprocesamiento vectorial.
+      Mapa interactivo sobre análisis de la dinámica del Río Magdalena (zona 2 - año 2018). Este proyecto reúne nuestro análisis cartográfico y de geoprocesamiento vectorial sobre un tramo del Río Magdalena (zona 2) correspondiente al año 2018. A partir de imagen satelital de referencia, delimitamos el cauce y las coberturas de vegetación para luego modelar su dinámica espacial mediante operaciones de Buffer, Clip y Unión.
     </p>
 
     <h2>¿Qué vas a encontrar en este mapa?</h2>
     <ul>
       <li><strong>Coberturas base (2018):</strong> Delimitación del cauce del río (<code>CAUCE_2018</code>) y de las islas o zonas de vegetación (<code>VEGETACION_2018</code>) dentro del cuadrante Zona_Estudio.</li>
       <li><strong>Geoprocesos vectoriales:</strong> Resultados de área de influencia (<code>ZONA_2_RIO_BUFFER_AÑO</code>), recorte espacial (<code>ZONA_2_RIO_CLIP</code>) y unión de entidades (<code>ZONAS_RIO_UNIR</code>).</li>
-      <li><strong>Control individual de capas:</strong> Herramienta para comparar cada etapa del proceso y consulta directa de atributos al hacer clic sobre cualquier polígono.</li>
+      <li>Control individual de capas para comparar cada etapa del proceso y consulta directa de atributos al hacer clic sobre cualquier polígono.</li>
     </ul>
+
+    <div class="autores">
+      <strong>Presentado por:</strong> Samuel Salas Bossa, Juan Mazo Lora y Juan Vergara Orozco
+    </div>
 
     <div class="caja-boton">
       <a href="mapa.html" class="boton-mapa">Explorar el mapa interactivo →</a>
